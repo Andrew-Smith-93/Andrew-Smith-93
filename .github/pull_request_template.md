@@ -1,0 +1,3 @@
+- [ ] Run `python3 .github/scripts/check-profile.py` with `cmark-gfm` installed, or confirm **Profile links and cards** passes on this PR.
+- [ ] For a changed card, compare its rendered text and link with the full-text profile.
+- [ ] For a changed figure or release claim, verify the source, date range, and linked section.
